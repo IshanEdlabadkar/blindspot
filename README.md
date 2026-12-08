@@ -190,7 +190,7 @@ More: [crypto design](docs/crypto.md) · [security notes](docs/security.md) · [
 
 | | Role |
 | --- | --- |
-| [Ishan Edlabadkar](https://github.com/IshanEdlabadkar) | Cryptography: encrypted scoring, private fetch, document server, deployment |
+| [Ishan Edlabadkar](https://github.com/IshanEdlabadkar) | Cryptography and infrastructure: encrypted scoring (LWE) and the reusable-hint design that cut per-question cryptography from about 2.7 s to milliseconds; private fetch (SimplePIR, batched); the local key helper; the Go document server; four hosted servers loading their libraries from Databricks with pinned hashes and local fallback; multi-server search; the benchmark and tracing tools; security hardening (rate limiting, HTTPS, Content-Security-Policy, corpus pinning) |
 | [Evan Gupta](https://github.com/EvanGPA) | ML and content: ingestion, retrieval, local answers and citations, evaluation, wiretap |
 | [Prithwiraj Purkait](https://github.com/prithwiraj10) | Client, UI and demo: client pipeline, web app, Live demo, integration |
 
